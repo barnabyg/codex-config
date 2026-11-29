@@ -8,3 +8,6 @@
 !/config.example.toml
 !/agent-guidance/
 !/agent-guidance/*.md
+!/skills/
+!/skills/batch/
+!/skills/batch/SKILL.md
