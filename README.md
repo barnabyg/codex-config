@@ -6,7 +6,7 @@ Shared guidance for two Windows PCs. The macOS installation is managed separatel
 
 - `AGENTS.md`: global instructions, kept at their existing size.
 - `agent-guidance/`: supporting documents referenced when needed, plus the existing research note.
-- `skills/batch/SKILL.md` coordinates work on several coding tickets in one session.
+- Personal skills live in [bhg-skills](https://github.com/barnabyg/bhg-skills). After pulling this configuration on each PC, follow its Windows installation instructions to restore batch and link the other skills.
 - `instructions.md`: existing empty file, retained with the original history.
 - `config.example.toml`: portable preferences selected from the first PC's configuration. This is a reference, not an automatically loaded configuration file.
 
