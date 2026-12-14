@@ -77,11 +77,10 @@ Cleanup is part of completing PR work. When you merge a PR, or learn during an a
 
 ## GitHub authentication and integration
 
-Sandboxed `gh auth status` failures are inconclusive because the host user's credentials may be unavailable to the sandbox. Continue through the host-keyring route; do not initiate `gh auth login` from that evidence alone.
-
-- Prefer the connected GitHub app for supported repository, issue, pull-request, comment, and label operations.
-- When `gh` or authenticated remote Git is required, request narrowly scoped execution outside the sandbox so it can use the host credential store. If authentication still fails there, report it rather than initiating a new login.
-- Keep credentials in the host keyring. Full Access, persisted `GH_TOKEN`/`GITHUB_TOKEN`, and `gh auth login --insecure-storage` are not authentication workarounds.
+- Prefer the connected GitHub app for all supported operations.
+- When authenticated Git or `gh` is required, request narrowly scoped execution outside the sandbox to access the Windows credential store.
+- Treat sandboxed authentication failures as inconclusive. If host authentication also fails, report it rather than initiating a new login.
+- Keep credentials in the host keyring. Do not use Full Access, persisted tokens, or insecure credential storage as workarounds.
 
 ## Compatibility and critical workflows
 
