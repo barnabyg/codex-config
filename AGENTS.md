@@ -100,3 +100,7 @@ For behaviour changes, report:
 - Every ticket requiring manual verification must provide **one documented command** that prepares and launches the application in a testable state and in the correct directory to run it from.
 - Supply the expected behaviour and a short, specific test scenario. Manual verification must not require knowledge of the application's internal tooling.
 - Focus manual testing on changed behaviour and regression risks rather than repeating automated commands. If meaningful manual testing does not apply, say so.
+
+## filmMaker on this PC
+
+For live filmMaker work across checkouts, run only the embedded Python from `D:/ComfyUI_windows_portable_filmMaker` with `ComfyUI/main.py --windows-standalone-build --listen 127.0.0.1 --port 8189` from that directory. Set `COMFYUI_URL=http://127.0.0.1:8189` in the process environment for studio launches and hardware qualifications, including older branches. If that endpoint is offline, start the dedicated copy. Use filmMaker's repository-owned API graphs. This setting is specific to filmMaker.
