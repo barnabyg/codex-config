@@ -16,6 +16,9 @@
 - Update relevant documentation when changing public interfaces.
 - Use conventional commit messages: `type(scope): description`.
 - When choosing a language for a new project, prefer TypeScript with strict mode; respect an existing project's language and conventions.
+- Unless otherwise specified, design desktop and web apps for both of these display configurations.
+  - 1920 × 1080 at 100% Windows scaling
+  - 3840 × 2160 (4K UHD) at 150% Windows scaling
 
 ## Conditional workflow references
 
